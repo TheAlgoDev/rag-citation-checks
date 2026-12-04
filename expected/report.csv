@@ -1,0 +1,13 @@
+claim_id,verdict,reason
+c01,supported,Exact triple occurs in at least one cited record.
+c02,supported,Exact triple occurs in at least one cited record.
+c03,supported,Exact triple occurs in at least one cited record.
+c04,supported,Exact triple occurs in at least one cited record.
+c05,mis-cited,Exact triple occurs only outside the cited records.
+c06,mis-cited,Exact triple occurs only outside the cited records.
+c07,mis-cited,Exact triple occurs only outside the cited records.
+c08,unsupported,No supplied record contains the exact triple.
+c09,unsupported,No supplied record contains the exact triple.
+c10,unsupported,No supplied record contains the exact triple.
+c11,invalid,A citation is missing or references an unknown record.
+c12,invalid,A citation is missing or references an unknown record.

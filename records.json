@@ -1,0 +1,38 @@
+{
+  "inspection-01": [
+    [
+      "pump-01",
+      "condition",
+      "serviceable"
+    ],
+    [
+      "pump-01",
+      "site",
+      "north"
+    ]
+  ],
+  "maintenance-02": [
+    [
+      "pump-02",
+      "condition",
+      "offline"
+    ],
+    [
+      "pump-02",
+      "site",
+      "south"
+    ]
+  ],
+  "inspection-03": [
+    [
+      "pump-03",
+      "condition",
+      "serviceable"
+    ],
+    [
+      "pump-03",
+      "site",
+      "south"
+    ]
+  ]
+}

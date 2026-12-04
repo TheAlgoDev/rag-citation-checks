@@ -1,0 +1,10 @@
+{
+  "claims": 12,
+  "records": 3,
+  "counts": {
+    "invalid": 2,
+    "mis-cited": 3,
+    "supported": 4,
+    "unsupported": 3
+  }
+}

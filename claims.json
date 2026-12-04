@@ -1,0 +1,133 @@
+[
+  {
+    "id": "c01",
+    "triple": [
+      "pump-01",
+      "condition",
+      "serviceable"
+    ],
+    "citations": [
+      "inspection-01"
+    ]
+  },
+  {
+    "id": "c02",
+    "triple": [
+      "pump-02",
+      "condition",
+      "offline"
+    ],
+    "citations": [
+      "maintenance-02"
+    ]
+  },
+  {
+    "id": "c03",
+    "triple": [
+      "pump-03",
+      "site",
+      "south"
+    ],
+    "citations": [
+      "inspection-03"
+    ]
+  },
+  {
+    "id": "c04",
+    "triple": [
+      "pump-01",
+      "site",
+      "north"
+    ],
+    "citations": [
+      "inspection-01",
+      "maintenance-02"
+    ]
+  },
+  {
+    "id": "c05",
+    "triple": [
+      "pump-02",
+      "condition",
+      "offline"
+    ],
+    "citations": [
+      "inspection-01"
+    ]
+  },
+  {
+    "id": "c06",
+    "triple": [
+      "pump-01",
+      "site",
+      "north"
+    ],
+    "citations": [
+      "inspection-03"
+    ]
+  },
+  {
+    "id": "c07",
+    "triple": [
+      "pump-03",
+      "condition",
+      "serviceable"
+    ],
+    "citations": [
+      "maintenance-02"
+    ]
+  },
+  {
+    "id": "c08",
+    "triple": [
+      "pump-01",
+      "condition",
+      "offline"
+    ],
+    "citations": [
+      "inspection-01"
+    ]
+  },
+  {
+    "id": "c09",
+    "triple": [
+      "pump-04",
+      "site",
+      "north"
+    ],
+    "citations": [
+      "inspection-01"
+    ]
+  },
+  {
+    "id": "c10",
+    "triple": [
+      "pump-02",
+      "owner",
+      "operations"
+    ],
+    "citations": [
+      "maintenance-02"
+    ]
+  },
+  {
+    "id": "c11",
+    "triple": [
+      "pump-01",
+      "site",
+      "north"
+    ],
+    "citations": []
+  },
+  {
+    "id": "c12",
+    "triple": [
+      "pump-03",
+      "site",
+      "south"
+    ],
+    "citations": [
+      "missing-record"
+    ]
+  }
+]
